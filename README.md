@@ -62,6 +62,23 @@ SmartStudyBuddy is an AI-powered web app built with **Flask** that helps student
 
 > Q1: What ethical concerns does AI raise?
 > Q2: How does AI impact everyday life?
+**# 📸 Project Screenshots**
+
+The first page:
+
+<img width="927" height="986" alt="Image" src="https://github.com/user-attachments/assets/b177a1f1-3030-410d-bedb-d87f154c9977" />
+
+Enter the text:
+
+<img width="893" height="970" alt="Image" src="https://github.com/user-attachments/assets/5fa22239-1f61-4512-9f8b-a1492dd50b28" />
+
+The summary page:
+
+<img width="910" height="866" alt="Image" src="https://github.com/user-attachments/assets/fbb0a9af-bca2-4c4e-9d6a-c14bf924f0ac" />
+
+The quiz page:
+
+<img width="876" height="704" alt="Image" src="https://github.com/user-attachments/assets/22ca0d2b-3202-4e05-a86a-5b754c3f2443" />
 
 ## 👩‍💻 Author
 
