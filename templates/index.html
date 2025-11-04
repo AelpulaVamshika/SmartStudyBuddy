@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartStudyBuddy</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>SmartStudyBuddy</h1>
+        <p>Paste your study material below to get a summary and a quiz!</p>
+        <form action="/summarize" method="post">
+            <textarea name="text_to_summarize" rows="20" placeholder="Paste your study material here..."></textarea>
+            <br>
+            <button type="submit">Summarize & Quiz</button>
+        </form>
+    </div>
+</body>
+</html>

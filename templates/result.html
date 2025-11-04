@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartStudyBuddy - Results</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Summary and Quiz Results</h1>
+
+        <div class="summary">
+            <h2>Summary</h2>
+            {% if summary %}
+                {% for sentence in summary %}
+                    <p>{{ sentence }}</p>
+                {% endfor %}
+            {% else %}
+                <p>No summary could be generated.</p>
+            {% endif %}
+        </div>
+
+        <div class="quiz">
+            <h2>Quiz</h2>
+            {% if quiz %}
+                {% for q in quiz %}
+                    <div class="question">
+                        <p>{{ loop.index }}. {{ q.question }}</p>
+                        <ul>
+                            {% for option in q.options %}
+                                <li>{{ option }}</li>
+                            {% endfor %}
+                        </ul>
+                        <p>
+                            <button onclick="showAnswer(this)">Show Answer</button>
+                            <span class="answer" style="display: none;">{{ q.answer }}</span>
+                        </p>
+                    </div>
+                {% endfor %}
+            {% else %}
+                <p>No quiz could be generated.</p>
+            {% endif %}
+        </div>
+
+        <p><a href="/">Go back</a></p>
+    </div>
+
+    <script>
+        function showAnswer(button) {
+            var answerSpan = button.nextElementSibling;
+            answerSpan.style.display = 'inline';
+            button.style.display = 'none';
+        }
+    </script>
+</body>
+</html>
